@@ -1,0 +1,11 @@
+id,name,category,producer,region,vintage,size,price,price_date,price_type
+RFB-001,Premier Grand Cru 2015 Bordeaux,wine,Domaine Excellence,Bordeaux France,2015,750ml,520.00,2024-01-16,retail
+RFB-002,Cave du Soleil Reserve 2018,wine,Cave du Soleil,Burgundy France,2018,750ml,175.00,2024-01-16,retail
+RFB-003,Glen Cairn 18yo Highland,whisky,Glen Cairn Distillery,Highlands Scotland,2005,700ml,185.00,2024-01-16,retail
+RFB-004,Valley Ridge Cabernet 2016,wine,Valley Ridge Vineyards,Napa Valley USA,2016,750ml,310.00,2024-01-16,retail
+RFB-005,Old Vine Shiraz 2017 Barossa,wine,Outback Estate,Barossa Valley Australia,2017,750ml,89.00,2024-01-16,retail
+RFB-006,Islay Single Malt 12yo Peated,whisky,Peat Haven,Islay Scotland,2011,700ml,92.00,2024-01-16,retail
+RFB-007,Gran Reserva Tempranillo 2013,wine,Bodega del Norte,Rioja Spain,2013,750ml,138.00,2024-01-16,retail
+RFB-008,Late Harvest Riesling 2020,wine,Rheingold Weingut,Mosel Germany,2020,750ml,78.00,2024-01-16,retail
+RFB-009,Kentucky Straight Bourbon Premium,whisky,Oak Barrel Distillery,Kentucky USA,2018,750ml,62.00,2024-01-16,retail
+RFB-010,Irish Single Pot Still 12yo,whisky,Emerald Isle Distillery,County Cork Ireland,2011,700ml,105.00,2024-01-16,retail

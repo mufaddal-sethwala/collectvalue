@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MDG-001",
+    "name": "Domaine Excellence Premier Grand Cru 2015",
+    "category": "wine",
+    "producer": "Domaine Excellence",
+    "region": "Bordeaux",
+    "vintage": 2015,
+    "size": "750ml",
+    "price": 465.00,
+    "price_date": "2024-01-17",
+    "price_type": "market"
+  },
+  {
+    "id": "MDG-002",
+    "name": "Speyside 21 Year Old Single Malt",
+    "category": "whisky",
+    "producer": "River Spey Distillers",
+    "region": "Speyside",
+    "vintage": 2002,
+    "size": "700ml",
+    "price": 360.00,
+    "price_date": "2024-01-17",
+    "price_type": "market"
+  },
+  {
+    "id": "MDG-003",
+    "name": "Napa Valley Cabernet Sauvignon 2016",
+    "category": "wine",
+    "producer": "Valley Ridge",
+    "region": "Napa Valley",
+    "vintage": 2016,
+    "size": "750ml",
+    "price": 335.00,
+    "price_date": "2024-01-17",
+    "price_type": "market"
+  },
+  {
+    "id": "MDG-004",
+    "name": "Sakura 15 Year Japanese Whisky",
+    "category": "whisky",
+    "producer": "Sakura Whisky Co.",
+    "region": "Japan",
+    "vintage": 2008,
+    "size": "700ml",
+    "price": 440.00,
+    "price_date": "2024-01-17",
+    "price_type": "market"
+  },
+  {
+    "id": "MDG-005",
+    "name": "Tuscan Sangiovese Riserva 2014",
+    "category": "wine",
+    "producer": "Tenuta Bella Vista",
+    "region": "Tuscany",
+    "vintage": 2014,
+    "size": "750ml",
+    "price": 218.00,
+    "price_date": "2024-01-17",
+    "price_type": "market"
+  },
+  {
+    "id": "MDG-006",
+    "name": "Tasmania Cask Strength Limited",
+    "category": "whisky",
+    "producer": "Mountain Creek Distillery",
+    "region": "Tasmania",
+    "vintage": 2015,
+    "size": "700ml",
+    "price": 205.00,
+    "price_date": "2024-01-17",
+    "price_type": "market"
+  },
+  {
+    "id": "MDG-007",
+    "name": "Burgundy Reserve Rouge 2018",
+    "category": "wine",
+    "producer": "Cave du Soleil",
+    "region": "Burgundy",
+    "vintage": 2018,
+    "size": "750ml",
+    "price": 188.00,
+    "price_date": "2024-01-17",
+    "price_type": "market"
+  },
+  {
+    "id": "MDG-008",
+    "name": "Highland Single Malt 18 Year",
+    "category": "whisky",
+    "producer": "Glen Cairn",
+    "region": "Highlands",
+    "vintage": 2005,
+    "size": "700ml",
+    "price": 192.00,
+    "price_date": "2024-01-17",
+    "price_type": "market"
+  }
+]

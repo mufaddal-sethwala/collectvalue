@@ -1,0 +1,98 @@
+[
+  {
+    "id": "AFA-001",
+    "name": "Premier Grand Cru Classé 2015",
+    "category": "wine",
+    "producer": "Domaine Excellence",
+    "region": "Bordeaux, France",
+    "vintage": 2015,
+    "size": "750ml",
+    "price": 485.00,
+    "price_date": "2024-01-15",
+    "price_type": "auction"
+  },
+  {
+    "id": "AFA-002",
+    "name": "Réserve Spéciale Rouge 2018",
+    "category": "wine",
+    "producer": "Cave du Soleil",
+    "region": "Burgundy, France",
+    "vintage": 2018,
+    "size": "750ml",
+    "price": 195.00,
+    "price_date": "2024-01-15",
+    "price_type": "auction"
+  },
+  {
+    "id": "AFA-003",
+    "name": "Highland Reserve 18 Year Single Malt",
+    "category": "whisky",
+    "producer": "Glen Cairn Distillery",
+    "region": "Highlands, Scotland",
+    "vintage": 2005,
+    "size": "700ml",
+    "price": 198.00,
+    "price_date": "2024-01-14",
+    "price_type": "auction"
+  },
+  {
+    "id": "AFA-004",
+    "name": "Vintage Estate Cabernet Sauvignon 2016",
+    "category": "wine",
+    "producer": "Valley Ridge Vineyards",
+    "region": "Napa Valley, USA",
+    "vintage": 2016,
+    "size": "750ml",
+    "price": 345.00,
+    "price_date": "2024-01-13",
+    "price_type": "auction"
+  },
+  {
+    "id": "AFA-005",
+    "name": "Speyside Gold 21 Year",
+    "category": "whisky",
+    "producer": "River Spey Distillers",
+    "region": "Speyside, Scotland",
+    "vintage": 2002,
+    "size": "700ml",
+    "price": 375.00,
+    "price_date": "2024-01-12",
+    "price_type": "auction"
+  },
+  {
+    "id": "AFA-006",
+    "name": "Japanese Single Malt 15 Year",
+    "category": "whisky",
+    "producer": "Sakura Whisky Co.",
+    "region": "Honshu, Japan",
+    "vintage": 2008,
+    "size": "700ml",
+    "price": 455.00,
+    "price_date": "2024-01-11",
+    "price_type": "auction"
+  },
+  {
+    "id": "AFA-007",
+    "name": "Riserva Classico 2014 Sangiovese",
+    "category": "wine",
+    "producer": "Tenuta Bella Vista",
+    "region": "Tuscany, Italy",
+    "vintage": 2014,
+    "size": "750ml",
+    "price": 225.00,
+    "price_date": "2024-01-10",
+    "price_type": "auction"
+  },
+  {
+    "id": "AFA-008",
+    "name": "Prestige Cuvée Brut Champagne",
+    "category": "wine",
+    "producer": "Maison Étoile",
+    "region": "Champagne, France",
+    "vintage": 2019,
+    "size": "750ml",
+    "price": 295.00,
+    "price_date": "2024-01-09",
+    "price_type": "auction"
+  }
+]
