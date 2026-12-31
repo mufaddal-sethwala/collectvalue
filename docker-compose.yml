@@ -1,0 +1,115 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: collectvalue-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-collectvalue}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-collectvalue_dev}
+      POSTGRES_DB: ${POSTGRES_DB:-collectvalue}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-collectvalue}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: collectvalue-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: ./api
+      dockerfile: Dockerfile
+    container_name: collectvalue-api
+    environment:
+      NODE_ENV: development
+      DATABASE_URL: postgres://${POSTGRES_USER:-collectvalue}:${POSTGRES_PASSWORD:-collectvalue_dev}@postgres:5432/${POSTGRES_DB:-collectvalue}
+      REDIS_URL: redis://redis:6379
+      JWT_SECRET: ${JWT_SECRET:-dev_jwt_secret_change_in_production}
+      PORT: 3001
+    ports:
+      - "3001:3001"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ./api:/app
+      - /app/node_modules
+    command: npm run start:dev
+
+  worker:
+    build:
+      context: ./worker
+      dockerfile: Dockerfile
+    container_name: collectvalue-worker
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-collectvalue}:${POSTGRES_PASSWORD:-collectvalue_dev}@postgres:5432/${POSTGRES_DB:-collectvalue}
+      REDIS_URL: redis://redis:6379
+      CELERY_BROKER_URL: redis://redis:6379/0
+      CELERY_RESULT_BACKEND: redis://redis:6379/0
+      LLM_PROVIDER: mock
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ./worker:/app
+      - /app/.venv
+    command: celery -A app.celery_app worker --loglevel=info --beat
+
+  web:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    container_name: collectvalue-web
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:3001
+      NEXT_PUBLIC_WS_URL: ws://localhost:3001
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+    volumes:
+      - ./web:/app
+      - /app/node_modules
+      - /app/.next
+    command: npm run dev
+
+  seed:
+    build:
+      context: ./api
+      dockerfile: Dockerfile
+    container_name: collectvalue-seed
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-collectvalue}:${POSTGRES_PASSWORD:-collectvalue_dev}@postgres:5432/${POSTGRES_DB:-collectvalue}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./api:/app
+      - /app/node_modules
+    command: npm run seed
+    profiles:
+      - seed
+
+volumes:
+  postgres_data:
+  redis_data:
